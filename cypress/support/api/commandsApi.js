@@ -50,7 +50,7 @@ Cypress.Commands.add('searchUserById', (userId) => {
     return userService.getAll({ _id: userId })
 })
 
-Cypress.Commands.add('criarProduto', (email, password, product) => {
+Cypress.Commands.add('createProduct', (email, password, product) => {
     const productCreate = {
         nome: product.nome,
         preco: product.preco,

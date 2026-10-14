@@ -2,6 +2,7 @@ import { Given, When, Then, Before, After } from '@badeball/cypress-cucumber-pre
 import { createUser, createUserAdmin } from '../../../../support/shared/factories/user'
 import productFactory from '../../../../support/shared/factories/product'
 import { HomePage } from '../../../../support/ui/pages/HomePage'
+import { setupTestData } from '../../../../support/ui/testSetup'
 
 
 const { createProduct } = productFactory
@@ -21,7 +22,7 @@ Given('I have an admin user and a regular user registered', function () {
 })
 
 Given('I have a product created by the admin', function () {
-  cy.criarProduto(
+    setupTestData.createProductViaAPI(
     this.userAdmin.email,
     this.userAdmin.password,
     this.product
