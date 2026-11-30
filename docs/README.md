@@ -2,7 +2,7 @@
 
 [![CI Status](https://github.com/Rommelfoxx/cypress-javascript-example/workflows/ServeRest%20QA%20CI/badge.svg)](https://github.com/Rommelfoxx/cypress-javascript-example/actions)
 [![Tests](https://img.shields.io/badge/tests-35%20passing-success)](https://github.com/Rommelfoxx/cypress-javascript-example)
-[![Cypress](https://img.shields.io/badge/cypress-16.1.1-brightgreen)](https://www.cypress.io/)
+[![Cypress](https://img.shields.io/badge/cypress-16.4.0-brightgreen)](https://www.cypress.io/)
 [![Node](https://img.shields.io/badge/node-24-blue)](https://nodejs.org/)
 
 A **reference project** showing how to build an **API & UI test automation framework** with [Cypress](https://www.cypress.io/) in **JavaScript**, using [Cucumber](https://cucumber.io/) for BDD and [K6](https://k6.io/) for performance testing.
@@ -720,7 +720,7 @@ const BASE_URL = 'https://serverest.dev'
 
 | Package | Version | Purpose |
 |---------|---------|---------|
-| `cypress` | ^16.1.1 | Test automation framework |
+| `cypress` | ^16.4.0 | Test automation framework |
 
 ### Development Dependencies
 
