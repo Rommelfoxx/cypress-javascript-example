@@ -1,7 +1,7 @@
 # 🧪 Cypress JavaScript – Test Automation Example
 
-[![CI Status](https://github.com/Rommelfoxx/cypress_javascript_example/workflows/ServeRest%20QA%20CI/badge.svg)](https://github.com/Rommelfoxx/cypress_javascript_example/actions)
-[![Tests](https://img.shields.io/badge/tests-35%20passing-success)](https://github.com/Rommelfoxx/cypress_javascript_example)
+[![CI Status](https://github.com/Rommelfoxx/cypress-javascript-example/workflows/ServeRest%20QA%20CI/badge.svg)](https://github.com/Rommelfoxx/cypress-javascript-example/actions)
+[![Tests](https://img.shields.io/badge/tests-35%20passing-success)](https://github.com/Rommelfoxx/cypress-javascript-example)
 [![Cypress](https://img.shields.io/badge/cypress-16.1.1-brightgreen)](https://www.cypress.io/)
 [![Node](https://img.shields.io/badge/node-24-blue)](https://nodejs.org/)
 
@@ -103,8 +103,8 @@ Feel free to fork it, copy patterns into your own projects, or open an issue wit
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Rommelfoxx/cypress_javascript_example.git
-cd cypress_javascript_example
+git clone https://github.com/Rommelfoxx/cypress-javascript-example.git
+cd cypress-javascript-example
 ```
 
 ### 2. Install dependencies
@@ -236,7 +236,7 @@ k6 run k6/tests/soak-test-usuarios.js
 ## 📁 Project Structure
 
 ```
-cypress_javascript_example/
+cypress-javascript-example/
 ├── .github/
 │   └── workflows/
 │       └── main.yml                     # CI/CD pipeline (parallel execution)
@@ -1053,7 +1053,7 @@ This project is for educational and testing purposes. Feel free to use it as a r
 
 **Rommelfoxx**
 - GitHub: [@Rommelfoxx](https://github.com/Rommelfoxx)
-- Project: [cypress_javascript_example](https://github.com/Rommelfoxx/cypress_javascript_example)
+- Project: [cypress-javascript-example](https://github.com/Rommelfoxx/cypress-javascript-example)
 
 ---
 
