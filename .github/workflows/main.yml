@@ -38,6 +38,11 @@ jobs:
       - name: Instalar dependências
         run: npm ci
 
+      # npm 11+ bloqueia scripts de instalação por padrão, então o binário
+      # do Cypress não é baixado no npm ci. Instala explicitamente.
+      - name: Instalar binário do Cypress
+        run: npx cypress install
+
       - name: Limpar relatórios anteriores
         run: |
           node <<'NODE'
@@ -198,6 +203,11 @@ jobs:
 
       - name: Instalar dependências
         run: npm ci
+
+      # npm 11+ bloqueia scripts de instalação por padrão, então o binário
+      # do Cypress não é baixado no npm ci. Instala explicitamente.
+      - name: Instalar binário do Cypress
+        run: npx cypress install
 
       - name: Verificar versão do Chrome disponível
         run: google-chrome --version
